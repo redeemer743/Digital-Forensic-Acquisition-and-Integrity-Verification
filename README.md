@@ -51,7 +51,7 @@ Explain why digital forensic investigators work with forensic copies or forensic
 | :--- | :--- |
 | **Case Number** | Forensic Image-001 |
 | **Evidence Number** | Image-001 |
-| **Examiner** | Redeemer Kekeli Yao Axame |
+| **Examiner** | Redeemer Kekeli |
 | **Source Device** | `\\.\PHYSICALDRIVE2` — Generic Flash Disk USB Device |
 | **Interface** | USB (Removable: True) |
 | **Source Data Size** | 1,901 MB |
