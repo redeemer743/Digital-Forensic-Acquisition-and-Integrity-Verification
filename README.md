@@ -6,8 +6,7 @@
 **Forensic Tool:** Exterro® FTK® Imager 8.3.1.6  
 
 ---
-<details>
-<summary><strong>View Assignment Brief / Prompt</strong></summary>
+
 
 ### Assignment 1: Digital Forensic Acquisition and Integrity Verification
 
@@ -44,7 +43,8 @@ Explain why digital forensic investigators work with forensic copies or forensic
 
 > **Note:** Use only a storage device you own or have been authorised to examine. Do not image devices containing personal or confidential data without permission.
 
-</details>
+
+
 ## Acquisition Metadata
 
 | Item | Details |
