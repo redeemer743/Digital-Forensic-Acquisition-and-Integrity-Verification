@@ -8,7 +8,7 @@
 ---
 
 
-### Assignment 1: Digital Forensic Acquisition and Integrity Verification
+### Assignment : Digital Forensic Acquisition and Integrity Verification
 
 **Task 1 & 2: Practical Forensic Imaging Using FTK Imager**
 Using FTK Imager, create a forensic image of a USB flash drive or another approved storage device that you own. Your practical exercise should include:
