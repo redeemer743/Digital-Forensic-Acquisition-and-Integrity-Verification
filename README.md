@@ -1,6 +1,6 @@
-# Assignment 1: Digital Forensic Acquisition and Integrity Verification
+# Digital Forensic Acquisition and Integrity Verification
 
-**Student / Examiner:** Redeemer Kekeli Yao Axame  
+**Student / Examiner:** Redeemer Kekeli 
 **Course / Module:** Digital Forensics  
 **Date of Acquisition:** 22 December 2026  
 **Forensic Tool:** Exterro® FTK® Imager 8.3.1.6  
@@ -43,13 +43,13 @@ I then selected the authorised removable USB device:
 * **Sector Count:** 3,893,248
 * **Source Data Size:** 1,901 MB
 
-![Figure 1: FTK Imager File menu — selecting "Create Disk Image…"](figure1.png)  
+![Figure 1: FTK Imager File menu — selecting "Create Disk Image…"](images/figure1.png)  
 *Figure 1: FTK Imager File menu — selecting “Create Disk Image…”*
 
-![Figure 2: Select Source — choosing "Physical Drive"](figure2.png)  
+![Figure 2: Select Source — choosing "Physical Drive"](images/figure2.png)  
 *Figure 2: Select Source — choosing “Physical Drive”*
 
-![Figure 3: Select Drive — selecting \\.\PHYSICALDRIVE2 - Generic Flash Disk USB Device [1GB USB]](figure3.png)  
+![Figure 3: Select Drive — selecting \\.\PHYSICALDRIVE2 - Generic Flash Disk USB Device [1GB USB]](images/figure3.png)  
 *Figure 3: Select Drive — selecting `\\.\PHYSICALDRIVE2` - Generic Flash Disk USB Device [1GB USB]*
 
 ---
@@ -63,7 +63,7 @@ I selected the **E01 (EnCase Evidence File)** format rather than Raw (dd), SMART
 * Stores verification hashes and supports court-admissible integrity checks;
 * Allows segmentation (fragment size 8000 MB; the image remained a single segment because source size was 1,901 MB).
 
-![Figure 4: Select Image Type — selecting E01 format](figure4.png)  
+![Figure 4: Select Image Type — selecting E01 format](images/figure4.png)  
 *Figure 4: Select Image Type — selecting E01 format*
 
 ---
@@ -82,10 +82,10 @@ I completed the **Evidence Item Information** fields as follows:
 | **Examiner** | Redeemer Kekeli Yao Axame |
 | **Notes** | Nil |
 
-![Figure 5: Create Image window — "Verify images after they are created" enabled](figure5.png)  
+![Figure 5: Create Image window — "Verify images after they are created" enabled](images/figure5.png)  
 *Figure 5: Create Image window — “Verify images after they are created” enabled*
 
-![Figure 6: Evidence Item Information — case, evidence number, and examiner details](figure6.png)  
+![Figure 6: Evidence Item Information — case, evidence number, and examiner details](images/figure6.png)  
 *Figure 6: Evidence Item Information — case, evidence number, and examiner details*
 
 ---
@@ -101,7 +101,7 @@ I saved the forensic image to a separate destination drive (`E:\`) to avoid writ
 * **AD Encryption:** Unchecked
 * **Resulting Segment:** `E:\Flashdrive Forensic Image.E01`
 
-![Figure 7: Select Image Destination — filename, path, compression, and fragment size](figure7.png)  
+![Figure 7: Select Image Destination — filename, path, compression, and fragment size](images/figure7.png)  
 *Figure 7: Select Image Destination — filename, path, compression, and fragment size*
 
 ---
@@ -122,13 +122,13 @@ The image file created was:
 * **Segment List:** `E:\Flashdrive Forensic Image.E01`
 * **Bad Blocks:** None found
 
-![Figure 8: Creating Image — acquisition in progress](figure8.png)  
+![Figure 8: Creating Image — acquisition in progress](images/figure8.png)  
 *Figure 8: Creating Image — acquisition in progress*
 
-![Figure 9: Drive/Image Verify Results — MD5 hash match and sector count](figure9.png)  
+![Figure 9: Drive/Image Verify Results — MD5 hash match and sector count](images/figure9.png)  
 *Figure 9: Drive/Image Verify Results — MD5 hash match and sector count*
 
-![Figure 10: Drive/Image Verify Results (scrolled) — SHA-1 hash match and "No bad blocks found in image"](figure10.png)  
+![Figure 10: Drive/Image Verify Results (scrolled) — SHA-1 hash match and "No bad blocks found in image"](images/figure10.png)  
 *Figure 10: Drive/Image Verify Results (scrolled) — SHA-1 hash match and “No bad blocks found in image”*
 
 ---
@@ -194,7 +194,7 @@ The full report (`Flashdrive Forensic Image.E01.txt`) records the following key 
 * **Tool:** Exterro® FTK® Imager 8.3.1.6
 * **Case Number:** Forensic Image-001
 * **Evidence Number:** Image-001
-* **Examiner:** Redeemer Kekeli Yao Axame
+* **Examiner:** Redeemer Kekeli
 * **Computer Name:** GAL1LE0
 * **Source Type:** Physical
 * **Drive Model:** Generic Flash Disk USB Device
