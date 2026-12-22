@@ -44,7 +44,7 @@ Explain why digital forensic investigators work with forensic copies or forensic
 > **Note:** Use only a storage device you own or have been authorised to examine. Do not image devices containing personal or confidential data without permission.
 
 
-
+---
 ## Acquisition Metadata
 
 | Item | Details |
